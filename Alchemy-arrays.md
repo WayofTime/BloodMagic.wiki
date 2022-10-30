@@ -15,7 +15,7 @@ Arcane Ashes are an item that is pivotal in the creation of Alchemy Arrays. Arca
 <p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![alt_text](images/image1.png "image_tooltip")
+![alt_text]()
 
 
  In order to create an Alchemy Array, press right-click (by default)  while looking at a block with the Arcane Ashes in hand. This will consume 1 durability out of 20 from the Arcane Ashes and draw a simple Alchemy Array, that by itself has no effects.
@@ -23,11 +23,7 @@ Arcane Ashes are an item that is pivotal in the creation of Alchemy Arrays. Arca
 When you click on the Alchemy Array, it will consume a single item from the stack in your hand and hold it in the array. These items are then used to determine the Alchemy Array's effect."
 
 
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
+![](https://github.com/WayofTime/BloodMagic/blob/1.18.2/src/main/resources/assets/bloodmagic/images/entries/alchemy_array/simple_array.png)
 
 
 <p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
