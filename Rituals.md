@@ -3,30 +3,19 @@
 Rituals consume LP from your [Soul Network](#soul-network) in order to do a variety of tasks. 
 
 For information on specific rituals, see [Ritual List](#list-of-rituals).
-
-
 ##### Activation Crystals {#activation-crystals}
 
 Your rituals require more than simply the correct arrangement of blocks and Sigils. An effort of will is required to open a channel from your Soul Network to the ritual, and the Activation Crystal will allow you to focus yourself enough to activate your rituals.
 
 
-
-<p id="gdcalert308" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image276.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert309">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image276.png "image_tooltip")
 
-
 Simply right click with a bound Activation Crystal on a Master Ritual Stone to activate the ritual it's part of - assuming it's suitably assembled, that is.
-
-
 ##### Rituals - Getting Started {#rituals-getting-started}
 
 Once you have gotten your [Blood Altar](#the-blood-altar) to Tier 3, you can delve into the wonderful world of Rituals. 
 
 For working with rituals, you will require the following: 
-
-
 
 * An [Activation Crystal](#activation-crystals). At tier 3 only the Weak Crystal is available. 
 * A Master Ritual Stone. Every ritual requires exactly one of these at its centre.
@@ -46,8 +35,6 @@ Remember that some rituals extend several blocks above and below the Master Ritu
 It is important to note that the crystal does not have to be bound to YOUR network - if you can get a hold of another player's crystal, you can activate rituals using their LP. Guard yours well!
 
 One last note; all rituals respond to a redstone signal, so sticking a lever on the side of the Master Ritual Stone is a good way to deactivate it. You can combine this knowledge with some of the information in [Redstone and Automation](#redstone-and-automation) to ensure your rituals shut down automatically long before your Soul Network runs dry.
-
-
 ##### Ritual Diviner {#ritual-diviner}
 
 Crafting rituals is an intricate business; Even if you have the correct Inscription Tools, you can't just slap runic inscriptions down any old how and expect things to happen. Luckily, the Ritual Diviner is here to help. 
@@ -55,12 +42,7 @@ Crafting rituals is an intricate business; Even if you have the correct Inscript
 Simply shift-right-click or shift-left-click while looking at empty air to cycle through the available rituals in either direction.
 
 
-
-<p id="gdcalert309" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image277.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert310">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image277.png "image_tooltip")
-
 
 Holding down right-click while looking at a Master Ritual Stone will make the Diviner build the currently selected ritual out of any Ritual Stones you may be carrying. It's almost like magic!
 
@@ -69,12 +51,7 @@ The Ritual Diviner cannot break blocks however, so make sure the area is clear b
 It's also worth noting that the base ritual diviner can only create some of the more basic rituals. If you want the most out of your diviner, you'll have to upgrade it with Dusk Inscription Tools.
 
 
-
-<p id="gdcalert310" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image278.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert311">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image278.png "image_tooltip")
-
 
 Unlike the Elemental Inscription Tools, the Ritual Diviner and Ritual Diviner [Dusk] will never run out.
 
@@ -85,29 +62,11 @@ The four base Elemental Inscription Tools can be crafted in your Altar for 1,000
 You can also use these tools to inscribe runes by hand, but this should only seriously be used for decorative purposes, as it is both slow and inaccurate.
 
 
-
-<p id="gdcalert311" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image279.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert312">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image279.png "image_tooltip")
-
-
-
-
-<p id="gdcalert312" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image280.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert313">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
 
 ![alt_text](images/image280.png "image_tooltip")
 
-
-
-
-<p id="gdcalert313" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image281.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert314">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image281.png "image_tooltip")
-
-
 
 ##### Ritual Stones {#ritual-stones}
 
@@ -116,48 +75,25 @@ Ritual Stones are the canvas upon which you will draw your Rituals. They also lo
 Note that the Inscription Tools used to have durability, but now they last forever! Rejoice, you can decorate your base with Fire Ritual Stones to your heart's content.
 
 
-
-<p id="gdcalert314" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image282.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert315">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image282.png "image_tooltip")
 
-
-
-
-<p id="gdcalert315" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image283.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert316">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image283.png "image_tooltip")
-
-
 
 ##### Ritual Tinkerer {#ritual-tinkerer}
 
 The Ritual Tinkerer is an essential tool for the advanced sanguimancer who is looking for all they can get out of their Rituals. It has three main modes, as described below. You can cycle between them by sneak-right-clicking.
 
 
-
-<p id="gdcalert316" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image284.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert317">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image284.png "image_tooltip")
-
-
-
 
 * Information: Describes the function of the Ritual, similar to the [Ritual Diviner](#ritual-diviner). 
 * Set Will Consumed: Tells the Ritual which kinds of Demon Will (if any) to consume from the [Aura](#demon-will-aura). Specify this by carrying Demon Will Crystals in your hotbar, one for each type of will you wish the Ritual to consume. Further information about the effects of Demon Will upon Rituals can be found on each Ritual's respective page in this book.
 * Define Area: Specifies the zone that the Ritual should work in, and displays the current zone. If multiple zones can be specified, shift-right-clicking on the Master Ritual Stone will cycle through them. Some Rituals can be expanded far beyond their default areas, but keep in mind that this will increase the LP cost to match...
-
-
 ### List of Rituals {#list-of-rituals}
 
 Some simpler Rituals will be available to you when you have a Tier III [Blood Altar](#the-blood-altar), but the more advanced ones will require Dusk Runes, and thus a Tier IV Altar. 
 
 Use a [Ritual Diviner](#ritual-diviner) to assemble the rituals, an [Activation Crystal](#activation-crystals) to activate them, and a [Ritual Tinkerer](#ritual-tinkerer) to fine-tune them. Don't forget to keep your [Soul Network](#soul-network) topped off!
-
-
 ##### Call of the Zephyr {#call-of-the-zephyr}
 
 Picks up items within its range and places them into the linked chest.
@@ -193,8 +129,6 @@ Max Volume: 1
 Horizontal Radius: 3
 
 Vertical Radius: 3
-
-
 ##### Crack of the Fractured Crystal {#crack-of-the-fractured-crystal}
 
 Breaks [Demon Will Crystal Clusters](#crystallized-will) of all [aspects](#demon-will-aspects) within its range, dropping the results on top of the crystals.
@@ -226,8 +160,6 @@ Max Volume: 250
 Horizontal Radius: 5
 
 Vertical Radius: 7
-
-
 ##### Crash of the Timberman {#crash-of-the-timberman}
 
 A standard tree-cutting machine, this ritual will cut down all trees and leaves within its area and collect the drops.
@@ -263,8 +195,6 @@ Max Volume: 1
 Horizontal Radius: 3
 
 Vertical Radius: 3
-
-
 ##### Dawn of the New Moon {#dawn-of-the-new-moon}
 
 Cracks open the ground, transporting a spheroid from the ground into the air. The shape extracted will be a spheroid of the designated size.
@@ -300,22 +230,11 @@ Vertical Radius: 70
 <span style="text-decoration:underline;">Default Size</span>
 
 
-
-<p id="gdcalert317" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image285.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert318">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image285.png "image_tooltip")
-
-
-<p id="gdcalert318" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image286.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert319">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
 
 ![alt_text](images/image286.png "image_tooltip")
 
-
 The result of using the ritual with the default settings.
-
-
 ##### Domain of the Filler {#domain-of-the-filler}
 
 Grabs blocks that are inside of the connected inventory and places them into the world.
@@ -353,8 +272,6 @@ Max Volume: 1
 Horizontal Radius: 3
 
 Vertical Radius: 3
-
-
 ##### Edge of the Hidden Realm {#edge-of-the-hidden-realm}
 
 Summons an Inversion pillar, the entrance to a [Demon Dungeon](#dungeons).
@@ -372,8 +289,6 @@ Total runes: 36
 [Weak Activation Crystal](#activation-crystals)
 
 Activation Cost: 80,000 LP
-
-
 ##### Focus of the Ellipsoid  {#focus-of-the-ellipsoid}
 
 Creates a hollow spheroid around the ritual using the blocks in the attached chest.
@@ -419,8 +334,6 @@ Max Volume: Full Range
 Horizontal Radius: 32
 
 Vertical Radius: 32
-
-
 ##### Gathering of the Forsaken Souls {#gathering-of-the-forsaken-souls}
 
 Applies [Will catalysts](#will-catalysts) to crystals within range from the attached inventory.
@@ -462,8 +375,6 @@ Max Volume: 1
 Horizontal Radius: 3
 
 Vertical Radius: 3
-
-
 ##### Mark of the Falling Tower {#mark-of-the-falling-tower}
 
 Consumes an item inside of its item range to summon a meteor full of resources from the sky, aimed directly at the ritual.
@@ -493,8 +404,6 @@ The size and resources gained vary based on the offering given. Normal offerings
 Mod items include: Dragon Bones (Ice and Fire), Certus Quartz (AE2), Andesite Alloy (Create), Copper Wire Coil (Immersive Engineering), Prosperity Shard (Mystical Agriculture), RF Coil (Thermal), and Advanced Alloy (Mekanism).
 
 [For a full list of sacrificial items, LP costs, and expected resources, see [our github](https://github.com/WayofTime/BloodMagic/tree/1.16.3/src/generated/resources/data/bloodmagic/recipes/meteor). Note the existence of meteors for other mods, such as Mekanism or Ice and Fire.]
-
-
 ##### Pathway to the Endless Realm
 
 Summons an Inversion Pillar to go deeper into the Demon Realm.
@@ -516,8 +425,6 @@ Total runes: 69
 Activation Cost: 150000 LP
 
 <span style="text-decoration:underline;">Beware</span>! The Demon Realm is highly dangerous. **Come Prepared.**
-
-
 ##### Penance of the Leaden Soul {#penance-of-the-leaden-soul}
 
 Consumes items from a linked chest to forcefully downgrade worn armour. [be sure to remove your [Training Bracelet](#training-bracelet)!]
@@ -545,12 +452,7 @@ Base Interval: 1 Tick
 This ritual consumes excess Upgrade Points (in the form of Tomes, Scraps, and Synthetic Upgrade Points) in order to apply Downgrades to your [Living Armour](#living-basics). These downgrades will harshly limit your abilities, but will provide you with a wealth of additional Upgrade Points to play around with, allowing for much more specialisation than was previously available to you.
 
 
-
-<p id="gdcalert319" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image287.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert320">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image287.png "image_tooltip")
-
 
 If you do not have enough points available to you, you can craft Synthetic Upgrade Points. Each one of these is worth a single Upgrade Point.
 
@@ -563,8 +465,6 @@ The downgrades applied to your armour depends on what Item(s) you place in the c
 The ritual will respect any settings you have configured on your [Living Armour Training Bracelet](#training-bracelet), so if you have it set to 'do not allow other upgrades' then the ritual will fail to apply the downgrades to you. If in doubt, put your Training Bracelet away!
 
  
-
-
 ##### Reap of the Harvest Moon {#reap-of-the-harvest-moon}
 
 Harvests plants within its range, dropping the results on the ground.
@@ -594,8 +494,6 @@ Max Volume: Full Range
 Horizontal Radius: 15
 
 Vertical Radius: 15
-
-
 ##### Resonance of the Faceted Crystal {#resonance-of-the-faceted-crystal}
 
 Breaks apart a well-grown [Raw Crystal Cluster](#crystallized-will) into separately [Aspected Crystal Clusters](#demon-will-aspects).
@@ -627,16 +525,9 @@ This ritual takes a well grown (At least 5 spires) [Raw Crystal Cluster](#crysta
 For more information on growing Demon Will Crystals, please see [Crystallized Will](#crystallized-will).
 
 
-
-<p id="gdcalert320" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image288.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert321">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image288.png "image_tooltip")
 
-
 Recommended setup for the Resonance of the Faceted Crystal Ritual.
-
-
 ##### Reverence of the Condor {#reverence-of-the-condor}
 
 Provides flight in an area around the ritual.
@@ -672,8 +563,6 @@ Full Range
 Horizontal Radius: 100
 
 Vertical Radius: 200
-
-
 ##### Rhythm of the Beating Anvil
 
 Crafts items based on the linked [Item Filter](#standard-item-filter) using the connected Input inventory.
@@ -706,61 +595,34 @@ Multiple types of Item Filter can be used, however the ritual will only ever acc
 
 The following filters are accepted: 
 
-
-
 * Standard Item Filter: specifies exactly which item to use in each slot.
 * Tag Item Filter: Uses _Tags_ to specify what items to use. E.G. If a recipe requires any kind of stone (but will work with andesite, granite, etc), you can use forge:stone in the filter. 
 * Mod Item Filter: This will try to use any item from the same mod in this slot.
-
-
 ###### Sample Filter
 
 
-
-<p id="gdcalert321" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image289.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert322">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image289.png "image_tooltip")
-
 
 _A Standard Item Filter configured to autocraft Stone Pickaxes._
 
 Next, the Item Filter has to be placed on the ritual. In this image we've used an Item Frame, however a chest can be used instead. Note that if you put multiple filters in the chest, only the first one will be used. 
 
 By default, the Input chest and Output chest are in the same place; however, this can be changed with the [Ritual Tinkerer](#ritual-tinkerer). This can be useful for recipes that re-use some components, such as your [Blood Orb](#soul-network).
-
-
 ###### The Placed Filter
-
-
 ##### 
-
-<p id="gdcalert322" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image290.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert323">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
 ![alt_text](images/image290.png "image_tooltip")
 
-
-<p id="gdcalert323" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image291.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert324">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image291.png "image_tooltip")
-
 
 _A filter and chest in normal locations, and a [Tinkered](#ritual-tinkerer) ritual with separate input and output chests._
 
 If you supply the ritual with Steadfast or Corrosive Will, then the ritual will instead try to autocraft with a linked [Hellfire Forge](#hellfire-forge) or [Alchemy Table](#alchemy-table), respectively. These recipes are all shapeless, but if you need 2 of an item, you'll have to specify it twice in the filter.
-
-
 ###### Alchemy Filter
 
 
-
-<p id="gdcalert324" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image292.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert325">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
 ![alt_text](images/image292.png "image_tooltip")
-
 
 _A filter configured for the crafting of [Simple Catalysts](#potion-crafting-basics)._
 
@@ -825,8 +687,6 @@ Ritual will instead craft using the linked [Hellfire Forge](#hellfire-forge).
 <span style="text-decoration:underline;">Corrosive</span>
 
 Ritual will instead craft using the linked [Alchemy Table](#alchemy-table)
-
-
 ##### Ritual of Living Evolution {#ritual-of-living-evolution}
 
 Increases the maximum amount of points on your [Living Armour](#living-equipment) to 300.
@@ -844,8 +704,6 @@ Total runes: 48
 Activation Cost: 50,000 LP
 
 Stand on the Master Ritual Stone while wearing Living Armour to use this ritual.
-
-
 ##### Ritual of Magnetism {#ritual-of-magnetism}
 
 Pulls up ores from the ground and puts them in its placement range.
@@ -868,8 +726,6 @@ Base Interval: 40 Ticks
 
 By default, the Ritual of Magnetism searches down to bedrock in a radius of 3 blocks out from the Master Ritual Stone for ores to collect. This can be augmented by placing an expensive block directly underneath the MRS, as follows:
 
-
-
 * Block of Iron: 7 blocks
 * Block of Gold: 15 blocks
 * Block of Diamond: 31 blocks
@@ -883,8 +739,6 @@ Max Volume: 50
 Horizontal Radius: 4
 
 Vertical Radius: 4
-
-
 ##### Ritual of Regeneration {#ritual-of-regeneration}
 
 Casts Regeneration on entities within its range if they are missing health. 
@@ -934,8 +788,6 @@ Horizontal Radius: 20
 Vertical Radius: 20
 
 Requires Corrosive Will.
-
-
 ##### Ritual of Speed {#ritual-of-speed}
 
 Launches players within its range in the direction of the ritual.
@@ -993,8 +845,6 @@ Max Volume: Full Range
 Horizontal Radius: 32
 
 Vertical Radius: 32
-
-
 ##### Ritual of the Crusher {#ritual-of-the-crusher}
 
 Breaks blocks within its crushing range and places the items into the linked chest.
@@ -1056,8 +906,6 @@ Max Volume: 50
 Horizontal Radius: 10
 
 Vertical Radius: 10
-
-
 ##### Ritual of the Feathered Knife {#ritual-of-the-feathered-knife}
 
 Drains health from nearby players and puts the LP into a nearby [Blood Altar](#the-blood-altar). LP gains are affected by [Runes of Self Sacrifice](#rune-of-self-sacrifice) and [Tough Palms](#tough-palms).
@@ -1121,8 +969,6 @@ Max Volume: Full Range
 Horizontal Radius: 25
 
 Vertical Radius: 15
-
-
 ##### Ritual of the Full Spring {#ritual-of-the-full-spring}
 
 Generates a source of water from the Master Ritual Stone.
@@ -1148,8 +994,6 @@ Max Volume: 9
 Horizontal Radius: 3
 
 Vertical Radius: 3
-
-
 ##### Ritual of the Green Grove {#ritual-of-the-green-grove}
 
 Grows crops within its area.
@@ -1217,8 +1061,6 @@ Max Volume: Full Range
 Horizontal Radius: 15
 
 Vertical Radius: 15
-
-
 ##### Ritual of the High Jump {#ritual-of-the-high-jump}
 
 Causes entities to leap up into the air.
@@ -1254,8 +1096,6 @@ Max Volume: Full Range
 Horizontal Radius: 1
 
 Vertical Radius: 100
-
-
 ##### Ritual of the Satiated Stomach {#ritual-of-the-satiated-stomach}
 
 Takes food from the linked chest and fills the player's saturation with it.
@@ -1297,8 +1137,6 @@ Max Volume: 1
 Horizontal Radius: 3
 
 Vertical Radius: 3
-
-
 ##### Ritual of the Martyr [WOOT addon] {#ritual-of-the-martyr-[woot-addon]}
 
 Uses a WOOT Factory within the Heart zone to provide mod damage to a nearby Blood Altar.
@@ -1346,8 +1184,6 @@ Max Volume: Full Range
 Horizontal Radius: 15
 
 Vertical Radius: 15
-
-
 ##### Ritual of the Shepherd {#ritual-of-the-shepherd}
 
 Increases the maturity rate of baby animals within its range.
@@ -1405,8 +1241,6 @@ Max Volume: 1
 Horizontal Radius: 3
 
 Vertical Radius: 3
-
-
 ##### Serenade of the Nether {#serenade-of-the-nether}
 
 Generates a source of Lava from the Master Ritual Stone.
@@ -1494,8 +1328,6 @@ Max Volume: 1
 Horizontal Radius: 10
 
 Vertical Radius: 10
-
-
 ##### Sound of the Cleansing Soul {#sound-of-the-cleansing-soul}
 
 Removes all upgrades from your [Living Armour](#living-equipment) and gives you the corresponding [Upgrade Tomes.](#upgrade-tomes) These Tomes can be used to re-apply them to your Living Armour. 
@@ -1515,8 +1347,6 @@ Total Runes: 48
 [Weak Activation Crystal](#activation-crystals)
 
 Activation Cost: 25,000 LP
-
-
 ##### The Sinner’s Burden {#the-sinner’s-burden}
 
 Increases gravity and prevents jumping.
@@ -1543,8 +1373,6 @@ Affects players.
 
 Disables gravity. Behaves similarly to the 
 
-<p id="gdcalert325" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Suspended"). Did you generate a TOC? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert326">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
 [Suspended](#heading=h.ngikvtm2zgqr) effect.
 
 <span style="text-decoration:underline;">Vengeful</span>
@@ -1568,8 +1396,6 @@ Max Volume: Full Range
 Horizontal Radius: 200
 
 Vertical Radius: 200
-
-
 ##### Well of Suffering {#well-of-suffering}
 
 Attacks mobs within its damage zone and puts the resulting LP into a nearby Blood Altar.
@@ -1619,8 +1445,6 @@ Horizontal Radius: 15
 Vertical Radius: 15
 
 Mobs will still drop non-player-kill mob drops. 
-
-
 ##### Yawning of the Void {#yawning-of-the-void}
 
 Destroys blocks within a large area.
@@ -1688,6 +1512,4 @@ Max Volume: 50
 Horizontal Radius: 4
 
 Vertical Radius: 4
-
-
 
