@@ -10,12 +10,7 @@ Alchemy Arrays are simple effects that originate from circles that are drawn on 
 
 Arcane Ashes are an item that is pivotal in the creation of Alchemy Arrays. Arcane Ashes can be crafted in the [Alchemy Table](#the-alchemy-table) using some early game items.
 
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text]()
+![grafik](https://user-images.githubusercontent.com/23401986/198892523-d363cbfc-4594-4f3b-819b-abbabbe98ff2.png)
 
 
  In order to create an Alchemy Array, press right-click (by default)  while looking at a block with the Arcane Ashes in hand. This will consume 1 durability out of 20 from the Arcane Ashes and draw a simple Alchemy Array, that by itself has no effects.
